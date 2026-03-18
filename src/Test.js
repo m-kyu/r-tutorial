@@ -3,7 +3,6 @@ import * as motion from "motion/react-client"
 import {variants} from './motion'
 import './App.css';
 
-let name = "홍길동";
 
 function Test(){
 
